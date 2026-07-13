@@ -22,7 +22,6 @@ public class ClienteService {
         CartaoDomain cartao = geraCartao.gerarParaCliente(cliente);
         cliente.setCartao(cartao);
         return clienteRepository.salvar(cliente);
-
     }
 
     public ClienteDomain buscarPorCpf(String cpf) {
