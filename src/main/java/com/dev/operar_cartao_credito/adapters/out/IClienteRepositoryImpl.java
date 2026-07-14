@@ -3,7 +3,7 @@ package com.dev.operar_cartao_credito.adapters.out;
 import com.dev.operar_cartao_credito.adapters.mapper.ClienteMapper;
 import com.dev.operar_cartao_credito.adapters.out.repositories.ClienteJpaRepository;
 import com.dev.operar_cartao_credito.application.domain.ClienteDomain;
-import com.dev.operar_cartao_credito.porters.out.ClienteRepository;
+import com.dev.operar_cartao_credito.porters.out.IClienteRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 import java.util.Optional;
@@ -11,7 +11,7 @@ import java.util.Optional;
 @Component
 @RequiredArgsConstructor
 
-public class ClienteRepositoryImpl implements ClienteRepository {
+public class IClienteRepositoryImpl implements IClienteRepository {
 
     private final ClienteJpaRepository clienteJpaRepository;
     private final ClienteMapper clienteMapper;

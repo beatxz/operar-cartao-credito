@@ -36,7 +36,7 @@ public class GeraDadosCartaoService {
     private LocalDate gerarDataExpiracao() {
         Random random = new Random();
         int mes = random.nextInt(12) + 1;
-        int ano = random.nextInt(5) + 2024;
+        int ano = random.nextInt(5) + 2026;
         return LocalDate.of(ano, mes, 1);
     }
 
