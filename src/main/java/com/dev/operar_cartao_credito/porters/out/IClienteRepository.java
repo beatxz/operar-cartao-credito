@@ -4,7 +4,7 @@ import com.dev.operar_cartao_credito.application.domain.ClienteDomain;
 
 import java.util.Optional;
 
-public interface ClienteRepository {
+public interface IClienteRepository {
 
     ClienteDomain salvar(ClienteDomain clientDomain);
 
